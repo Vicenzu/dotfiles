@@ -28,7 +28,6 @@ return {
 					"asm_lsp",
 					"ts_ls",
 					"sqlls",
-					"omnisharp",
 					"basedpyright",
 					"intelephense",
 					"clangd",
